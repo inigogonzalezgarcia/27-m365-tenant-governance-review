@@ -154,7 +154,7 @@ Want this adapted to your tenant? For example:
 
 Get in touch:
 
-- Website (contact form): [inigogonzalezgarcia.github.io](https://inigogonzalezgarcia.github.io/about.html#contacto)
+- Website (contact form): [inigogonzalezgarcia.com](https://inigogonzalezgarcia.com/about.html#contacto)
 - LinkedIn: [linkedin.com/in/igonzalez93](https://www.linkedin.com/in/igonzalez93)
 
 ## License
